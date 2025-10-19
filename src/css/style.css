@@ -1,0 +1,53 @@
+body {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.login {
+      position: absolute;
+      width: 500px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+}
+
+.users > div {
+  border-bottom: #100c08 1px solid;
+  border-radius: 5px;
+  background-color: rgb(187, 236, 236);
+  padding: 5px;
+}
+
+.chat {
+  position: relative;
+  color: white;
+}
+
+.close {
+  position: absolute;
+  top: -24px;
+  right: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+}
+
+
+.chat-block {
+  position: relative;
+}
+
+.input-chat{
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  width: -webkit-fill-available;
+}
+
+pre {
+  text-wrap: auto;
+}
